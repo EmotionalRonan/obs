@@ -1,6 +1,1658 @@
 # Mihomo-Verified Working Proxy Nodes (v2)
-# Tested: 2026-12-28 07:01:14
+# Tested: 2026-12-29 07:05:07
 # Test URL: http://www.gstatic.com/generate_204 | Timeout: 4000ms
-# Verified working: 0 / 12 sampled
-# Weighted estimate: ~0 / 16 total
+# Verified working: 131 / 428 sampled
+# Weighted estimate: ~229 / 714 total
 proxies:
+  - name: '🇵🇱 PL #0004'
+    cipher: aes-256-cfb
+    password: jt2ekBNc9HuVtm2a
+    port: 9052
+    server: 217.30.10.44
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0123'
+    type: hysteria
+    server: 38.174.184.194
+    port: 20022
+    protocol: udp
+    up: 20 Mbps
+    down: 20 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇮🇹 IT #0063'
+    type: ss
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0045'
+    type: vmess
+    server: 176.126.192.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🇺🇸 US #0112'
+    type: hysteria
+    server: 204.202.24.20
+    port: 35678
+    protocol: udp
+    up: 100 Mbps
+    down: 100 Mbps
+    auth-str: dongtaiwang.com
+    sni: www.bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0175'
+    type: vmess
+    server: 64.204.147.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    _source: stairnode.com
+  - name: '🏳️ ?? #0240'
+    type: vless
+    server: 85.90.196.146
+    port: 443
+    uuid: e9c74198-8649-48c3-af41-6b9463d2f8c9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI
+      short-id: 01312a10bde874ca
+    _source: mibei77.com
+  - name: '🇺🇸 US #0131'
+    type: hysteria
+    server: 38.6.222.132
+    port: 11008
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0064'
+    type: vmess
+    server: 64.204.147.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0118'
+    type: vmess
+    server: 151.244.213.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🇺🇸 US #0036'
+    alterId: 0
+    cipher: auto
+    network: tcp
+    port: 18000
+    server: 84.17.41.2
+    skip-cert-verify: false
+    sub_tag: A004-260618
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    xudp: true
+    packet-encoding: xudp
+    servername: vmess.lbw666.dpdns.org
+    _source: clashnode.cc
+  - name: '🇫🇷 FR #0010'
+    type: hysteria
+    server: 62.210.70.191
+    port: 33221
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0234'
+    type: ss
+    server: 151.244.213.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🏳️ ?? #0114'
+    type: vmess
+    server: 151.244.213.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🇫🇷 FR #0001'
+    port: 8090
+    server: 217.181.201.254
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0177'
+    type: vmess
+    server: 151.242.31.125
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    _source: stairnode.com
+  - name: '🇺🇸 US #0107'
+    type: hysteria
+    server: 38.174.184.195
+    port: 25674
+    protocol: udp
+    up: 20 Mbps
+    down: 20 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0148'
+    type: vmess
+    server: 151.244.213.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0081'
+    type: vless
+    server: 146.196.67.231
+    port: 443
+    uuid: 1f0815cc-b9e7-4511-ad27-c01c73fcbf91
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: xzoeT1M64Upr5hikGDMBSLOUDUYVt-GZjkMGb9_yNj0
+      short-id: 602f784758e1b5c1
+    _source: clashnodev2ray.github.io
+  - name: '🇷🇴 RO #0004'
+    password: None
+    port: 9002
+    server: 193.176.84.39
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0067'
+    type: ss
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0108'
+    type: hysteria
+    server: 137.175.82.42
+    port: 25671
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇳🇱 NL #0015'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.183
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0263'
+    type: ss
+    server: 151.244.213.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🇺🇸 US #0031'
+    alterId: '0'
+    cipher: auto
+    network: tcp
+    port: 18000
+    server: 38.110.1.246
+    skip-cert-verify: false
+    sub_tag: S004-260618
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    xudp: true
+    packet-encoding: xudp
+    servername: community.fastly.steamstatic.com
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0042'
+    type: vless
+    server: 46.28.65.25
+    port: 443
+    uuid: ec1195e3-3dba-455b-b289-87c54b105c73
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: pp79bTIQXSXzBRV2xisOMCq_XABcnbcJHPve3sPdHww
+      short-id: bcc73a37f53824d1
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0137'
+    type: vmess
+    server: 151.244.213.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0171'
+    type: hysteria2
+    server: 172.233.38.94
+    port: 47751
+    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+    udp: true
+    sni: api.push.apple.com
+    skip-cert-verify: true
+    obfs: salamander
+    obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇮🇹 IT #0059'
+    type: ss
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0117'
+    type: hysteria
+    server: 137.175.82.42
+    port: 20022
+    protocol: udp
+    up: 20 Mbps
+    down: 20 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇨🇿 CZ #0004'
+    password: None
+    port: 443
+    server: 185.216.35.66
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0037'
+    type: vmess
+    server: 202.50.253.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0049'
+    type: vless
+    server: 107.181.139.171
+    port: 443
+    uuid: 78ea4c6f-83ea-4140-889f-5e37287c8325
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: bYWQEASj7rrUvsNWYzY_J50yc1RaafLYKKHHK8rhJy4
+      short-id: 11b0a75d9423e3c6
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0186'
+    type: vless
+    server: 140.248.145.242
+    port: 443
+    udp: true
+    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+    tls: true
+    servername: piracy-android.video-streams.org
+    client-fingerprint: chrome
+    alpn:
+    - http/1.1
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: piracy-android.video-streams.org
+    _source: stairnode.com
+  - name: '🏳️ ?? #0043'
+    type: vmess
+    server: 151.242.20.26
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0062'
+    type: vless
+    server: 217.217.250.170
+    port: 443
+    uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
+      short-id: 79ce32eef8138ae8
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0097'
+    type: vmess
+    server: 82.153.62.44
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0133'
+    type: vless
+    server: 151.244.213.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0181'
+    type: vless
+    server: 132.243.65.220
+    port: 8443
+    udp: true
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    packet-encoding: none
+    tls: true
+    servername: ee3.relayhub.icu
+    client-fingerprint: chrome
+    alpn:
+    - h2
+    - http/1.1
+    network: xhttp
+    xhttp-opts:
+      path: /connect
+      mode: packet-up
+    _source: stairnode.com
+  - name: '🏳️ ?? #0151'
+    type: vmess
+    server: 151.244.213.26
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🇬🇧 GB #0016'
+    network: tcp
+    port: 4443
+    server: 57.129.131.200
+    sub_tag: A004-260618
+    type: vless
+    udp: true
+    uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+    xudp: true
+    packet-encoding: xudp
+    servername: 57.129.131.200
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0211'
+    type: vless
+    server: 103.227.210.196
+    port: 443
+    uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
+      short-id: 8a3e55808583dedd
+    _source: mibei77.com
+  - name: '🇱🇻 LV #0002'
+    cipher: aes-256-cfb
+    password: kSPmvwdFzGMMW5pY
+    port: 9007
+    server: 185.135.86.175
+    sub_tag: X001-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇳🇱 NL #0018'
+    cipher: aes-128-cfb
+    password: shadowsocks
+    port: 443
+    server: 109.201.152.181
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0095'
+    type: vless
+    server: 157.254.25.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0094'
+    type: vless
+    server: 185.253.118.245
+    port: 443
+    uuid: a08a6704-b6c0-4893-bdf2-da13f935e58f
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw
+      short-id: cd62f7ddf72a2dcc
+    _source: clashnodev2ray.github.io
+  - name: '🇷🇴 RO #0003'
+    password: None
+    port: 9002
+    server: 193.176.84.27
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0047'
+    type: vless
+    server: 5.149.254.13
+    port: 443
+    uuid: d11ba951-ffc0-48f0-9058-beef0d340c87
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: GrQb3mGyQCZk2HY-46YyA7VTG7-KUNWjSgUKxSh-D14
+      short-id: 992550e8bb0f53a6
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0125'
+    type: vless
+    server: 164.138.2.35
+    port: 8443
+    uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: apple.com
+    sni: apple.com
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+      short-id: 6ba85179e30d4fc2
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0218'
+    type: vless
+    server: 64.204.147.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: mibei77.com
+  - name: '🇵🇱 PL #0003'
+    cipher: aes-256-cfb
+    password: tkhHVxxfM2QErBWe
+    port: 9062
+    server: 217.30.10.44
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0037'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.215.132.9
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇷🇴 RO #0002'
+    password: 'null'
+    port: 9002
+    server: 193.176.84.33
+    skip-cert-verify: true
+    sni: 193.176.84.33
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    username: 'null'
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0233'
+    type: ss
+    server: 151.244.213.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🇮🇹 IT #0042'
+    type: ss
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0082'
+    type: vmess
+    server: 64.204.147.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0168'
+    type: hysteria2
+    server: 66.70.179.198
+    port: 8444
+    password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+    udp: true
+    sni: vpn.local
+    skip-cert-verify: true
+    obfs: salamander
+    obfs-password: KCxd7iT2uwrrWvLM
+    _source: stairnode.com
+  - name: '🏳️ ?? #0103'
+    type: ss
+    server: 151.244.213.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🇱🇺 LU #0001'
+    port: 443
+    server: 185.221.132.242
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0226'
+    type: vless
+    server: 151.244.213.52
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: mibei77.com
+  - name: '🏳️ ?? #0170'
+    type: ss
+    server: 108.130.116.227
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=
+    udp: true
+    _source: stairnode.com
+  - name: '🇮🇹 IT #0035'
+    type: ss
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0139'
+    type: vmess
+    server: 151.244.213.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    _source: clashnodev2ray.github.io
+  - name: '🇮🇹 IT #0066'
+    type: ss
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0105'
+    type: hysteria
+    server: 137.175.82.41
+    port: 45678
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇺🇸 US #0111'
+    type: hysteria
+    server: 137.175.82.41
+    port: 25673
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0182'
+    type: vmess
+    server: 64.204.147.98
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    _source: stairnode.com
+  - name: '🇮🇹 IT #0032'
+    type: ss
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0064'
+    type: ss
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0128'
+    type: hysteria
+    server: 38.6.222.131
+    port: 11008
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇮🇹 IT #0060'
+    type: ss
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0200'
+    type: vless
+    server: 130.94.36.68
+    port: 443
+    uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
+      short-id: 5d8f27f6f68c50ed
+    _source: mibei77.com
+  - name: '🏳️ ?? #0150'
+    type: vmess
+    server: 151.244.213.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    _source: clashnodev2ray.github.io
+  - name: '🇳🇱 NL #0020'
+    password: 'null'
+    port: 443
+    server: 51.158.243.91
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    username: 'null'
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0229'
+    type: vless
+    server: 151.244.213.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: mibei77.com
+  - name: '🏳️ ?? #0219'
+    type: vless
+    server: 64.204.147.232
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: mibei77.com
+  - name: '🇯🇵 JP #0009'
+    type: ss
+    server: 8.216.8.135
+    port: 5555
+    password: '123456'
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🇺🇸 US #0109'
+    type: hysteria
+    server: 137.175.82.41
+    port: 25671
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0053'
+    type: ss
+    server: 157.254.25.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0078'
+    type: vless
+    server: 82.152.192.168
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0149'
+    type: vmess
+    server: 151.244.213.62
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0176'
+    type: vless
+    server: 13.141.36.33
+    port: 443
+    udp: true
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    packet-encoding: xudp
+    tls: true
+    reality-opts:
+      public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+      short-id: f72d4a2c7cbbacb1
+    client-fingerprint: chrome
+    servername: 80cb66x.nl13.h1clayd.click
+    network: xhttp
+    xhttp-opts:
+      path: /d610f026b146
+      host: 80cb66x.nl13.h1clayd.click
+      mode: auto
+    _source: stairnode.com
+  - name: '🏳️ ?? #0033'
+    type: vless
+    server: 46.28.64.160
+    port: 443
+    uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
+      short-id: 532e18d89700dc9b
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0051'
+    type: vmess
+    server: 185.155.103.206
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0179'
+    type: vmess
+    server: 151.242.31.177
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    _source: stairnode.com
+  - name: '🇺🇸 US #0046'
+    password: None
+    port: 9002
+    server: 138.199.35.207
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0178'
+    type: vmess
+    server: 163.192.11.87
+    port: 2086
+    uuid: d42471c0-1e0a-49f2-888c-3629869e4d78
+    alterId: 0
+    cipher: auto
+    udp: true
+    network: ws
+    ws-opts:
+      path: /d42471c0-1e0a-49f2-888c-3629869e4d78-vm
+      headers:
+        Host: www.bing.com
+    _source: stairnode.com
+  - name: '🏳️ ?? #0212'
+    type: ss
+    server: 82.153.62.145
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🏳️ ?? #0039'
+    type: vless
+    server: 195.123.217.226
+    port: 443
+    uuid: 6688df19-344d-43a4-a88e-74818287e3d2
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JOFRhs2gRd2i2jViV4LIprSTCW4L1KjTBV1D77kvPEg
+      short-id: fbdbf5ffcf9db4f5
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0036'
+    type: vmess
+    server: 185.116.173.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0061'
+    type: vless
+    server: 193.42.38.158
+    port: 443
+    uuid: 224e5387-a8b9-43e1-b3ae-eef73fe1945c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 9v1RU3Tryalm3GfYhAVUZYrX1o6PPdoorUAzz0Nvigs
+      short-id: 2bbf564be527e2ca
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0054'
+    type: ss
+    server: 157.254.25.9
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0123'
+    type: vmess
+    server: 151.244.213.44
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🇩🇪 DE #0020'
+    port: 443
+    server: 176.94.74.21
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇨🇭 CH #0004'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 23.166.88.189
+    sub_tag: M003-260806
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0122'
+    type: hysteria
+    server: 137.175.82.41
+    port: 20022
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇺🇸 US #0121'
+    type: hysteria
+    server: 137.175.82.41
+    port: 25674
+    protocol: udp
+    up: 20 Mbps
+    down: 20 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇺🇸 US #0119'
+    type: hysteria
+    server: 204.202.24.22
+    port: 35678
+    protocol: udp
+    up: 20 Mbps
+    down: 20 Mbps
+    auth-str: dongtaiwang.com
+    sni: www.bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇮🇹 IT #0082'
+    type: ss
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🏳️ ?? #0198'
+    type: ss
+    server: 64.204.147.216
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🏳️ ?? #0217'
+    type: vless
+    server: 64.204.147.88
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: mibei77.com
+  - name: '🏳️ ?? #0071'
+    type: vmess
+    server: 64.204.147.251
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0080'
+    type: vless
+    server: 195.123.208.230
+    port: 443
+    uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
+      short-id: 0487227ce0c90d69
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0231'
+    type: vless
+    server: 151.244.213.61
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: mibei77.com
+  - name: '🇺🇸 US #0106'
+    type: hysteria
+    server: 137.175.82.43
+    port: 25672
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0030'
+    type: vless
+    server: 185.116.173.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: clashnodev2ray.github.io
+  - name: '🇳🇱 NL #0013'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.199
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0236'
+    type: ss
+    server: 151.244.213.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🏳️ ?? #0147'
+    type: vmess
+    server: 151.244.213.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    _source: clashnodev2ray.github.io
+  - name: '🇯🇵 JP #0007'
+    type: ss
+    server: 47.91.15.175
+    port: 5555
+    password: '123456'
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0174'
+    type: vmess
+    server: 82.153.62.171
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    _source: stairnode.com
+  - name: '🇺🇸 US #0124'
+    type: hysteria
+    server: 137.175.82.44
+    port: 25673
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🇵🇱 PL #0005'
+    cipher: aes-256-cfb
+    password: mENfxTFQpRKKh4As
+    port: 9071
+    server: 217.30.10.44
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇬🇧 GB #0014'
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+    port: 8080
+    server: 98.98.207.163
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0110'
+    type: hysteria
+    server: 137.175.82.41
+    port: 25672
+    protocol: udp
+    up: 11 Mbps
+    down: 55 Mbps
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0040'
+    type: vless
+    server: 85.155.149.171
+    port: 443
+    uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+    sni: www.ubuntu.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
+      short-id: 131762b75bb6de0e
+    _source: clashnodev2ray.github.io
+  - name: '🇳🇱 NL #0017'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.185
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0041'
+    alterId: '0'
+    cipher: auto
+    network: tcp
+    port: 18000
+    server: 67.220.85.46
+    skip-cert-verify: false
+    sub_tag: S004-260618
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    xudp: true
+    packet-encoding: xudp
+    servername: community.fastly.steamstatic.com
+    _source: clashnode.cc
+  - name: '🏳️ ?? #0032'
+    type: ss
+    server: 185.116.173.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0031'
+    type: ss
+    server: 185.116.173.9
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0199'
+    type: ss
+    server: 64.204.147.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🏳️ ?? #0041'
+    type: vless
+    server: 185.116.173.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0162'
+    type: ss
+    server: 151.244.213.9
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0046'
+    type: vmess
+    server: 64.204.147.161
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0127'
+    type: ss
+    server: 151.244.213.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🇺🇸 US #0130'
+    type: hysteria
+    server: 137.175.82.43
+    port: 20022
+    protocol: udp
+    up: 20 Mbps
+    down: 20 Mbps
+    auth-str: dongtaiwang.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0215'
+    type: vless
+    server: 194.164.31.175
+    port: 443
+    uuid: 3c82bbe9-ad4c-4c13-a0d7-da693881b02f
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: apple.com
+    sni: apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E
+      short-id: a8f46df4
+    _source: mibei77.com
+  - name: '🇺🇸 US #0125'
+    type: hysteria
+    server: 204.202.24.21
+    port: 35678
+    protocol: udp
+    up: 20 Mbps
+    down: 20 Mbps
+    auth-str: dongtaiwang.com
+    sni: www.bing.com
+    skip-cert-verify: true
+    alpn:
+    - h3
+    _source: stairnode.com
+  - name: '🏳️ ?? #0134'
+    type: vless
+    server: 151.244.213.43
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: cloudflare.com
+    sni: cloudflare.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0108'
+    type: vmess
+    server: 151.244.213.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    _source: clashnodev2ray.github.io
+  - name: '🏳️ ?? #0169'
+    type: vless
+    server: 202.85.53.7
+    port: 48826
+    udp: true
+    uuid: c190fa36-269d-4de8-9a34-79125242f061
+    servername: 202.85.53.7
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 202.85.53.7
+    _source: stairnode.com
